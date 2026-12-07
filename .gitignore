@@ -1,0 +1,4 @@
+# Never commit private keys or credentials
+*.pem
+*.key
+.env
